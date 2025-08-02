@@ -1,0 +1,38 @@
+img
+{
+    height: 100px;
+    width: 100px;
+    /* border-top-left-radius: 500px;
+    border-top-right-radius: 500px;
+    border-bottom-left-radius: 500px;
+    border-bottom-right-radius: 500px; */
+    border-radius: 50%;
+}
+body
+{
+    background: linear-gradient(135deg,rgb(169, 207, 169),rgba(167, 148, 148, 0.144),rgb(207, 195, 195),rgb(90, 190, 207));
+    height: 100vh;
+    background-image: url(./avengers-endgame-final-battle_5120x2880_xtrafondos.com.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    /* box-sizing: border-box; */
+}
+.outerbox
+{
+    background: linear-gradient(135deg,rgb(169, 207, 169),rgba(167, 148, 148, 0.144),rgb(207, 195, 195),rgb(90, 190, 207));
+    height: 100vh;
+    height: 70vh;
+    width: 20vw;
+    background-color: white;
+    text-align: center;
+    padding: 50px;
+    border-radius: 50px;
+    box-shadow: 3px 3px 3px gray;
+    box-sizing: border-box;
+    margin: 10% 35%;
+    
+    
+
+
+}
